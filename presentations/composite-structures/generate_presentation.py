@@ -345,4 +345,4 @@ content_slide(
 # ===========================================================================
 output_path = "Composite_Structures_Automobiles.pptx"
 prs.save(output_path)
-print(f"Presentation saved → {output_path}  ({prs.slides.__len__()} slides)")
+print(f"Presentation saved → {output_path}  ({len(prs.slides)} slides)")
